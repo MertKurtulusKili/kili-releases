@@ -1,8 +1,8 @@
 {
-  "version": "0.1.1",
-  "file": "Kili-Setup-0.1.1.exe",
-  "size": 532099409,
-  "sha256": "d8ded1bf00e26331a92d6fa2a3b941e2877f50811413da3191c53175386855a6",
-  "date": "2026-12-08",
-  "url": "https://github.com/MertKurtulusKili/kili-releases/releases/download/v0.1.1/Kili-Setup-0.1.1.exe"
+  "version": "0.1.3",
+  "file": "Kili-Setup-0.1.3.exe",
+  "size": 626341902,
+  "sha256": "cdeb7e47c57437fe6ff93eb2f2df9a16c18c38497736e792f4229c621605b443",
+  "date": "2026-12-10",
+  "url": "https://github.com/MertKurtulusKili/kili-releases/releases/download/v0.1.3/Kili-Setup-0.1.3.exe"
 }
